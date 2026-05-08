@@ -1,0 +1,349 @@
+.cabecera {
+    height: auto;
+    width: 100%;
+}
+
+.apertura {
+    padding: 1rem;
+    width: 100%;
+    height: auto;
+}
+
+
+.frase1 {
+    font-size: 1rem;
+}
+
+.boton1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #32462f;
+    padding: 1.5rem 0rem;
+}
+
+.boton-de-orden {
+    width: auto;
+    height: auto;
+    font-size: 1rem;
+}
+
+
+.logotipo {
+    width: 4rem;
+    height: 4rem;
+}
+
+.barras{
+    font-size: 1rem;
+}
+
+main {
+    margin-bottom: 3rem;
+    border-bottom: 0.1rem solid lightgray;
+}
+
+.marginado{
+    margin: 0rem;
+}
+
+.marginado2{
+    margin: 0rem;
+}
+
+
+/* ----------------------------- */
+
+.cero-bloque {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: auto;
+}
+
+.zero-section {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    margin-bottom: 3.2rem;
+}
+
+.promo {
+    display: block;
+    width: 50%;
+    height: 100%;
+}
+
+.title0 {
+    padding: 3rem 3rem 1.5rem 3rem;
+    font-size: 2.2rem;
+    line-height: 4rem;
+}
+
+.texto0 {
+    padding: 0.5rem 4rem;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 3rem;
+}
+
+.eGift {
+    font-size: 1.6rem;
+    width: auto;
+    height: auto;
+}
+
+
+/* --------------------------- */
+
+.primer-bloque {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    order: 1;
+}
+
+.first-section {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    margin-bottom: 3.2rem;
+}
+
+.teFrio {
+    display: block;
+    width: 50%;
+    height: 100%;
+    order: 2;
+}
+
+.title1 {
+    padding: 3rem 3rem 1.5rem 3rem;
+    font-size: 2.2rem;
+    line-height: 4rem;
+}
+
+.texto1 {
+    padding: 0.5rem 4rem;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 3rem;
+}
+
+.boton-de-tea {
+    font-size: 1.6rem;
+    width: auto;
+    height: auto;
+}
+
+/* ------------------------------------- */
+
+
+.secondSection {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    margin-bottom: 3.2rem;
+}
+
+.good-afternoon {
+    display: block;
+    width: 50%;
+    height: 100%;
+}
+
+.segundo-bloque {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+}
+
+
+.see-afternoon-menu {
+    font-size: 1.6rem;
+    height: auto;
+    width: auto;
+}
+
+.title2 {
+    padding: 3rem 3rem 1.5rem 3rem;
+    font-size: 2.2rem;
+    line-height: 4rem;
+}
+
+.texto2 {
+    padding: 0.5rem 6rem;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 3rem;
+}
+
+/* ----------------------------- */
+
+.thirdSection {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    margin-bottom: 3.2rem;
+}
+
+.latte-matcha {
+    width: 50%;
+    height: 100%;
+    order: 2;
+}
+
+.tercer-bloque {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    order: 1;
+}
+
+.title3 {
+    padding: 3rem 6rem 1.5rem 6rem;
+    font-size: 2.4rem;
+    line-height: 4rem;
+}
+
+.texto3 {
+    padding: 0.5rem 5rem;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 3rem;
+}
+
+.ordenar-ahora {
+    font-size: 1.6rem;
+    height: 3.5rem;
+    width: 10rem;
+}
+
+
+/* ----------------------------- */
+
+.fourthSection {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    margin-bottom: 3.2rem;
+}
+
+.matcha-morado {
+    width: 50%;
+    height: 100%;
+}
+
+.cuarto-bloque {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: center;
+    height: auto;
+    width: 100%;
+}
+
+.title4 {
+    padding: 3rem 6rem 1.5rem 6rem;
+    font-size: 2.4rem;
+    line-height: 4rem;
+}
+
+.texto4 {
+    padding: 0.5rem 5rem;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 3rem;
+}
+
+.see-the-spring-menu {
+    font-size: 1.6rem;
+    height: 3.5rem;
+    width: 19rem;
+}
+
+
+/* ----------------------------- */
+
+.fifthSection {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    margin-bottom: 3.2rem;
+}
+
+.cafe-con-crema {
+    width: 50%;
+    height: auto;
+    order: 2;
+
+}
+
+.quinto-bloque {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    order: 1;
+}
+
+.title5 {
+    padding: 3rem 6rem 1.5rem 6rem;
+    font-size: 2.4rem;
+    line-height: 4rem;
+}
+
+.texto5 {
+    padding: 0.5rem 5rem;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 3rem;
+}
+
+.start-an-order {
+    font-size: 1.6rem;
+    height: auto;
+    width: auto;
+}
+
+
+.menu-footer p {
+    font-size: 1.5rem;
+}
+
+
+
+.principal-lista-escondida {
+    display: none;
+}

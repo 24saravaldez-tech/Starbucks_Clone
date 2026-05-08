@@ -1,0 +1,238 @@
+.marginado2 {
+    max-width: 120.4rem;
+    margin: 0 auto;
+    padding: 0rem 2rem;
+    width: 100%;
+}
+
+.marginado {
+    max-width: 100rem;
+    margin: 0 auto;
+    padding: 0rem 4rem;
+    width: 100%;
+}
+
+
+.cabecera {
+    display: flex;
+    align-items: center;
+    height: 6rem;
+}
+
+
+footer {
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 4rem;
+}
+
+.lista-escondida {
+    font-size: 0.8rem;
+    color: #00000094;
+    padding: 1.3rem 1rem;
+    border: none;
+    font-weight: 500;
+}
+
+.lista-de-cabecera,
+.menu-cabecera ul,
+.seccion-dos,
+.ubicacion i,
+.ubicacion p,
+.boton-sign-in,
+.boton-join-now {
+    font-size: 0.9rem;
+}
+
+
+.frase1 {
+    font-size: 1.2rem;
+}
+
+.boton1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #32462f;
+    padding: 1.5rem 0rem;
+}
+
+.boton-de-orden {
+    width: auto;
+    height: auto;
+    font-size: 1.2rem;
+}
+
+
+.logotipo {
+    width: 4rem;
+    height: 4rem;
+    margin-left: 4rem;
+}
+
+
+
+.title0,
+.title1,
+.title2,
+.title3,
+.title4,
+.title5 {
+    padding: 3rem 3rem 1.5rem 3rem;
+    font-size: 2.2rem;
+    line-height: 4rem;
+}
+
+.texto0,
+.texto1,
+.texto2,
+.texto3,
+.texto4,
+.texto5 {
+    font-size: 1.7rem;
+}
+
+.eGift {
+    font-size: 1.3rem;
+    width: auto;
+    height: auto;
+}
+
+
+/* --------------------------- */
+
+.boton-de-tea {
+    font-size: 1.3rem;
+    width: auto;
+    height: auto;
+}
+
+/* ------------------------------------- */
+
+
+.see-afternoon-menu {
+    font-size: 1.3rem;
+    height: auto;
+    width: auto;
+}
+
+/* ----------------------------- */
+
+.ordenar-ahora {
+    font-size: 1.3rem;
+    height: 3.5rem;
+    width: 10rem;
+}
+
+
+/* ----------------------------- */
+
+.see-the-spring-menu {
+    font-size: 1.3rem;
+    height: 3.5rem;
+    width: 19rem;
+}
+
+
+/* ----------------------------- */
+
+.start-an-order {
+    font-size: 1.3rem;
+    height: auto;
+    width: auto;
+}
+
+
+
+
+
+.aviso {
+    font-size: 1.5rem;
+}
+
+
+.flecha {
+    display: none;
+}
+
+
+.lista-desplegable {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    border-bottom: 0.1rem solid lightgray;
+}
+
+.lista-desplegable ul {
+    border-bottom: none;
+}
+
+.principal-lista-escondida {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    list-style: none;
+    padding: 0;
+}
+
+
+.contenedor-columnas {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    list-style: none;
+}
+
+.menu-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 0.8rem 0.5rem;
+}
+
+.menu-footer p {
+    padding-left: 1.5rem;
+    font-size: 1rem;
+    margin-bottom: 3rem;
+}
+
+.icon {
+    border-radius: 50%;
+    font-size: 1.5rem;
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.icono-spotify {
+    border-radius: 50%;
+    font-size: 2.7rem;
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.mas-info {
+    display: flex;
+    padding: 2rem 0rem;
+    border-bottom: 0.1rem solid lightgray;
+}
+
+.mas-info ul {
+    list-style: none;
+    padding: 0rem;
+}
+
+
+
+.info {
+    font-size: 1rem;
+    color: black;
+    padding: 1rem 2rem;
+}
+
+.copyright p {
+    line-height: 2.2rem;
+    padding: 1.5rem 2rem 4rem 2rem;
+    color: rgba(0, 0, 0, .58);
+    font-size: 1.5rem;
+}
